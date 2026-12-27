@@ -1,0 +1,2 @@
+- Run the tests with `python -m unittest`.
+- The tests describe the intended behaviour. Fix the code, not the tests.
